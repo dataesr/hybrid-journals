@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+# cache des réponses OpenAlex (plusieurs Go) et données brutes : régénérables via fetch.py
+cache/
+data/
+# fichier d audit volumineux, régénéré par build.py
+output/revues_candidates_toutes.csv

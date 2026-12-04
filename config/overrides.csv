@@ -1,0 +1,5 @@
+# Corrections manuelles appliquées avant les règles automatiques.
+# cle : editeur (host_organization_name OpenAlex) | source_id (S...) | issn_l
+# statut : exclu | hybride | hybride (historique)
+cle,valeur,statut,motif
+editeur,Hans Publishers,exclu,éditeur full OA (hanspub.org) non indexé DOAJ ; OA mal détecté par OpenAlex
